@@ -1,0 +1,5 @@
+project('gtkdiscus', 'c')
+gtkdep = dependency('gtk4')
+adwdep = dependency('libadwaita-1')
+soupdep = dependency('libsoup-3.0')
+executable('gtkdiscus', 'main.c', 'gui.c', 'network.c', dependencies : [gtkdep, adwdep, soupdep] )

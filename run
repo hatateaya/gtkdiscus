@@ -1,0 +1,4 @@
+#!/bin/bash
+meson setup builddir
+meson compile -C builddir/
+./builddir/gtkdiscus
